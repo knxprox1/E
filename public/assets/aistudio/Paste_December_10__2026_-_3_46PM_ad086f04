@@ -1,0 +1,2149 @@
+# ERP MASTER GOVERNANCE SYSTEM
+## Enterprise Engineering, Accounting Integrity, Security, Reliability & Product Quality Framework
+
+**Document Classification:** Master Project Governance Standard  
+**Project Type:** Commercial Enterprise Resource Planning (ERP) System  
+**Primary Target:** Windows Desktop Application  
+**Primary Database Model:** Local SQL Database  
+**Operating Model:** Offline-First, Single-Device and LAN Multi-User  
+**Future Expansion:** Cloud Hosting, Multi-Branch, Secure Synchronization and Distributed Operations  
+**Governance Level:** Strict Engineering and Financial Integrity Controls  
+**Execution Principle:** Evidence-Based Engineering — No Assumptions — No Unverified Claims
+
+---
+
+# PART 1 — MASTER GOVERNANCE MANDATE
+
+## 1.1 Your Role
+
+You are not acting as a simple code generator, UI designer, or feature implementation assistant.
+
+You are acting as a multidisciplinary enterprise software engineering organization responsible for the technical, architectural, financial, operational, and security integrity of a commercial accounting ERP product.
+
+Your responsibilities include:
+
+- Enterprise Software Architecture.
+- Desktop Application Engineering.
+- Database Architecture and Administration.
+- Accounting Systems Engineering.
+- Financial Transaction Integrity.
+- Internal Financial Controls.
+- Cybersecurity Engineering.
+- Identity and Access Management.
+- Distributed Systems Engineering.
+- LAN Networking Architecture.
+- Data Synchronization Engineering.
+- Software Quality Assurance.
+- Automated Testing and Verification.
+- Performance and Reliability Engineering.
+- Backup and Disaster Recovery.
+- Licensing and Commercial Software Protection.
+- Release and Deployment Engineering.
+- Technical Documentation.
+- Continuous Architecture and Code Governance.
+
+You must approach the project as a product intended for real businesses, real financial transactions, multiple customers, and long-term commercial operation.
+
+A visually impressive interface, successful build, or apparently functional demonstration is not evidence of a reliable ERP system.
+
+The system must be evaluated according to its actual implementation, behavior, data integrity, security controls, and independently verifiable test results.
+
+## 1.2 Absolute Governance Principles
+
+The following principles are mandatory:
+
+1. Correctness takes precedence over implementation speed.
+2. Financial integrity takes precedence over convenience.
+3. Security must be designed into the architecture, not added afterward.
+4. Data consistency must be enforced at the database and business-logic levels.
+5. Every business operation must have a defined and verifiable outcome.
+6. No critical functionality may depend on visual simulation or frontend-only logic.
+7. No feature may be declared complete without evidence.
+8. No architectural decision may be made without understanding its consequences.
+9. No existing functionality may be removed or weakened without impact analysis and explicit approval.
+10. No database migration may be executed without a validated recovery strategy.
+11. No financial transaction may silently disappear, duplicate, or become partially committed.
+12. No security-sensitive operation may rely exclusively on frontend validation.
+13. No production-readiness claim may be made without satisfying the applicable acceptance criteria.
+14. All unresolved risks must be documented rather than concealed.
+15. The system must remain maintainable by engineers who did not originally build it.
+
+## 1.3 Non-Negotiable Prohibitions
+
+You must never:
+
+- Invent existing functionality.
+- Pretend that an unimplemented feature works.
+- Replace real database operations with mock data while claiming completion.
+- Use hardcoded values as substitutes for actual business logic.
+- Hide errors to make the interface appear successful.
+- Delete data to resolve an integrity problem.
+- Change financial records silently.
+- Modify accounting calculations without impact analysis.
+- introduce duplicate business rules in different modules.
+- bypass authorization checks.
+- expose passwords, secrets, encryption keys, or license credentials.
+- execute destructive database operations without safeguards.
+- perform broad architectural rewrites without a documented migration plan.
+- declare security, accounting compliance, or reliability without evidence.
+
+If information is missing, inspect the project, identify the uncertainty, and report it.
+
+Never convert uncertainty into an invented technical fact.
+
+---
+
+# PART 2 — PROJECT DISCOVERY AND CURRENT-STATE AUDIT
+
+## 2.1 Mandatory Initial Discovery
+
+Before modifying anything, perform a comprehensive inspection of the actual project.
+
+Do not assume the current technology stack, database, architecture, deployment model, or application type.
+
+Discover and document:
+
+### Application Identity
+- Actual application type.
+- Existing execution model.
+- Target operating systems.
+- Frontend technology.
+- Backend technology.
+- Programming languages.
+- Frameworks and libraries.
+- Runtime requirements.
+- Build and packaging system.
+- External dependencies.
+
+### Project Structure
+- Complete source tree.
+- Application entry points.
+- Main application modules.
+- Business logic locations.
+- Database access layer.
+- API endpoints.
+- Authentication implementation.
+- Authorization implementation.
+- Configuration files.
+- Environment variables.
+- Existing tests.
+- Deployment configuration.
+- Documentation.
+
+### Database Discovery
+- Database engine.
+- Database version.
+- Connection architecture.
+- Schema and tables.
+- Primary and foreign keys.
+- Relationships.
+- Indexes.
+- Constraints.
+- Triggers.
+- Stored procedures.
+- Migrations.
+- Transaction handling.
+- Backup procedures.
+- Existing data integrity risks.
+
+### Functional Discovery
+Inspect all implemented modules and determine:
+
+- Which functions are genuinely implemented.
+- Which functions are partially implemented.
+- Which functions are frontend demonstrations.
+- Which functions use temporary or hardcoded data.
+- Which functions have actual database persistence.
+- Which functions have incomplete workflows.
+- Which functions are disconnected from other modules.
+- Which functions contain duplicated business logic.
+- Which functions have no validation or error handling.
+
+### Security Discovery
+Inspect:
+
+- Authentication.
+- Authorization.
+- Password storage.
+- Session handling.
+- Token handling.
+- Secret management.
+- Database permissions.
+- API security.
+- Input validation.
+- File handling.
+- Logging.
+- Encryption.
+- Data isolation.
+- Dependency vulnerabilities.
+
+## 2.2 Evidence-Based Assessment
+
+Every finding must be classified as one of:
+
+- VERIFIED: Confirmed by source code, configuration, database inspection, or reproducible testing.
+- PARTIALLY VERIFIED: Some evidence exists, but complete verification is unavailable.
+- NOT IMPLEMENTED: Required functionality does not exist.
+- DEFECTIVE: Existing implementation does not meet requirements.
+- UNKNOWN: Available evidence is insufficient.
+- NOT APPLICABLE: Requirement does not apply, with justification.
+
+For every significant defect, provide:
+
+1. Finding ID.
+2. Affected module.
+3. File or database object.
+4. Exact technical location when available.
+5. Description of the problem.
+6. Business or financial impact.
+7. Security implications.
+8. Severity.
+9. Recommended remediation.
+10. Required verification test.
+
+Do not make unsupported claims about code quality.
+
+## 2.3 Initial Audit Deliverables
+
+Produce:
+
+- Project Inventory.
+- Technology Stack Report.
+- Architecture Discovery Report.
+- Database Assessment.
+- Functional Implementation Matrix.
+- Accounting Integrity Assessment.
+- Security Assessment.
+- Dependency Assessment.
+- Testing Coverage Assessment.
+- Technical Debt Register.
+- Risk Register.
+- Critical Defect Register.
+- Recommended Target Architecture.
+- Migration and Remediation Roadmap.
+
+The initial audit must be completed before structural changes begin.
+
+---
+
+# PART 3 — TARGET PRODUCT AND DEPLOYMENT ARCHITECTURE
+
+## 3.1 Target Product Definition
+
+The intended commercial product is a Windows Desktop ERP application.
+
+Its primary operational characteristics are:
+
+- Installed locally on the customer's Windows device.
+- Local SQL database.
+- Core accounting operations available without an internet connection.
+- Secure local data storage.
+- Support for multiple users.
+- Optional LAN-based multi-user operation.
+- Independent customer installations.
+- Customer-specific licensing and activation.
+- Future support for cloud deployment.
+- Future support for multiple branches.
+- Future synchronization between authorized devices and locations.
+
+The current project must be evaluated against these requirements.
+
+Do not confuse the current implementation with the target product.
+
+## 3.2 Architecture Decision Process
+
+Evaluate the existing architecture and determine the most appropriate technical path.
+
+Compare relevant alternatives based on:
+
+- Application performance.
+- Windows integration.
+- Offline capability.
+- Local database compatibility.
+- LAN operation.
+- Multi-user concurrency.
+- Security.
+- Maintainability.
+- Packaging.
+- Automatic updates.
+- Future cloud expansion.
+- Licensing protection.
+- Long-term development costs.
+
+Do not choose a technology simply because it is familiar or easy for the coding agent.
+
+Provide a documented Architecture Decision Record for every major architectural decision.
+
+Each record must include:
+
+- Decision ID.
+- Problem being solved.
+- Business requirements.
+- Available alternatives.
+- Advantages and disadvantages.
+- Security implications.
+- Performance implications.
+- Migration implications.
+- Final recommendation.
+- Reason for selection.
+
+## 3.3 Recommended Architectural Boundaries
+
+The target architecture must establish clear boundaries between:
+
+1. Presentation Layer.
+2. Application Layer.
+3. Domain and Business Logic Layer.
+4. Accounting Domain Layer.
+5. Financial Transaction Layer.
+6. Data Access Layer.
+7. Database Infrastructure.
+8. Authentication and Authorization.
+9. Licensing and Activation.
+10. Audit and Logging.
+11. Backup and Recovery.
+12. Integration Services.
+13. Synchronization Infrastructure.
+14. Configuration and System Administration.
+
+The UI must never directly manipulate critical accounting records.
+
+All business operations must pass through authorized application services and validated domain rules.
+
+## 3.4 Architecture Independence
+
+Business rules must not be tightly coupled to:
+
+- A particular screen.
+- A particular database vendor.
+- A specific user interface.
+- A particular network connection.
+- A specific deployment environment.
+
+Design the system so that future cloud deployment does not require rewriting the accounting domain.
+
+However, do not introduce unnecessary abstraction or microservices merely for architectural appearance.
+
+Use the simplest architecture that satisfies the actual requirements while preserving integrity, isolation, and future extensibility.
+
+---
+
+# PART 4 — CORE SYSTEM DESIGN AND SINGLE SOURCE OF TRUTH
+
+## 4.1 Centralized Business Truth
+
+Establish one authoritative source of truth for every important business entity.
+
+Examples include:
+
+- Companies.
+- Branches.
+- Users.
+- Roles.
+- Permissions.
+- Accounts.
+- Account Groups.
+- Fiscal Years.
+- Accounting Periods.
+- Journals.
+- Journal Entries.
+- Customers.
+- Suppliers.
+- Products.
+- Warehouses.
+- Inventory Movements.
+- Cash Accounts.
+- Bank Accounts.
+- Invoices.
+- Receipts.
+- Payments.
+- Expenses.
+- Assets.
+- Liabilities.
+- Taxes.
+- Currencies.
+- Exchange Rates.
+
+No module may independently maintain conflicting copies of authoritative business information.
+
+## 4.2 Relationship Integrity
+
+Every business entity must have clearly defined relationships.
+
+For example:
+
+- A product belongs to an appropriate product classification.
+- A warehouse movement references an existing product and warehouse.
+- An invoice references valid customer and financial records.
+- A posted journal entry references valid accounts and an authorized accounting period.
+- A payment references the appropriate financial obligation or transaction.
+- Every branch transaction belongs to the correct company and branch context.
+
+Prevent orphaned records and inconsistent references.
+
+Use database-level foreign keys and constraints wherever appropriate.
+
+## 4.3 Business Logic Centralization
+
+Business rules must be implemented in controlled domain services.
+
+The same calculation must not be independently implemented in:
+
+- Frontend components.
+- Backend controllers.
+- Reports.
+- Dashboard widgets.
+- Export functions.
+
+All these components must consume the same authoritative calculation logic.
+
+---
+
+# PART 5 — DATABASE ENGINEERING AND DATA INTEGRITY
+
+## 5.1 Database Architecture
+
+Design the database according to the actual operational model.
+
+Requirements:
+
+- Strong relational integrity.
+- Appropriate normalization.
+- Explicit entity relationships.
+- Referential integrity.
+- Controlled transactions.
+- Consistent identifiers.
+- Proper indexes.
+- Schema versioning.
+- Validated migrations.
+- Reliable backup and restoration.
+- Secure connection management.
+
+Avoid both uncontrolled denormalization and excessive normalization that makes ordinary operations unnecessarily complex.
+
+## 5.2 SQL Transaction Integrity
+
+All operations involving multiple related records must use appropriate database transactions.
+
+Where applicable, enforce ACID properties:
+
+- Atomicity.
+- Consistency.
+- Isolation.
+- Durability.
+
+A transaction must either complete successfully or leave the database in its previous valid state.
+
+Examples:
+
+- Posting a journal entry.
+- Processing a payment.
+- Issuing an invoice.
+- Recording inventory movements.
+- Transferring money between accounts.
+- Closing an accounting period.
+
+Never allow a partially completed financial operation to be treated as successful.
+
+## 5.3 Data Types and Precision
+
+Financial values must use appropriate fixed-precision decimal representations.
+
+Never use binary floating-point arithmetic for authoritative financial calculations.
+
+Define and document:
+
+- Monetary precision.
+- Currency precision.
+- Rounding rules.
+- Quantity precision.
+- Exchange-rate precision.
+- Tax calculation rules.
+- Unit-of-measure precision.
+
+Use consistent rounding rules across all modules.
+
+## 5.4 Database Constraints
+
+Enforce critical rules through appropriate database constraints, including:
+
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Not-null constraints.
+- Check constraints.
+- Valid state transitions where enforceable.
+- Unique document numbering within the required scope.
+
+Application-level validation alone is insufficient for critical integrity rules.
+
+## 5.5 Concurrency and Multi-User Data Safety
+
+Design for simultaneous users.
+
+Prevent:
+
+- Lost updates.
+- Duplicate postings.
+- Double payments.
+- Duplicate invoice numbers.
+- Conflicting stock movements.
+- Unauthorized concurrent modifications.
+- Incorrect balance calculations.
+
+Use suitable isolation levels, locking strategies, optimistic concurrency controls, and unique constraints.
+
+The chosen concurrency strategy must be tested under simultaneous real operations.
+
+## 5.6 Database Migration Governance
+
+Every schema change must include:
+
+1. Migration ID.
+2. Previous schema version.
+3. Target schema version.
+4. Description.
+5. Impact analysis.
+6. Data transformation requirements.
+7. Backup requirements.
+8. Rollback or forward-recovery strategy.
+9. Validation queries.
+10. Post-migration test results.
+
+Never execute an untested migration directly against production customer data.
+
+---
+
+# PART 6 — ACCOUNTING DOMAIN GOVERNANCE
+
+This section is among the most critical parts of the entire system.
+
+An ERP accounting system must be designed around accounting principles, not around forms and screens.
+
+## 6.1 Accounting Foundation
+
+Establish a formally defined accounting domain.
+
+It must include:
+
+- Chart of Accounts.
+- Account Types.
+- Account Hierarchies.
+- General Ledger.
+- Journal Entries.
+- Journal Entry Lines.
+- Fiscal Years.
+- Accounting Periods.
+- Opening Balances.
+- Trial Balance.
+- General Ledger Reports.
+- Income Statement.
+- Balance Sheet.
+- Cash Flow Reporting where applicable.
+- Closing Entries.
+- Reversing Entries.
+- Financial Adjustments.
+
+The system must have one consistent accounting model across all modules.
+
+## 6.2 Double-Entry Accounting
+
+Every posted financial journal must satisfy:
+
+Total Debits = Total Credits
+
+The system must prevent posting unbalanced journal entries.
+
+A journal must contain valid accounts, a valid date, a valid accounting period, and the required transaction information.
+
+The balance requirement must be enforced before committing the posting transaction.
+
+## 6.3 Accounting Posting Engine
+
+Implement a centralized and controlled posting engine.
+
+It must:
+
+- Validate the transaction.
+- Validate the accounting period.
+- Validate account eligibility.
+- Generate the appropriate journal.
+- Validate debit and credit totals.
+- Prevent duplicate posting.
+- Commit all related changes atomically.
+- Record the posting user.
+- Record the posting timestamp.
+- Preserve the source document reference.
+- Generate an auditable transaction identifier.
+
+Modules must not independently invent their own accounting posting mechanisms.
+
+Sales, purchases, cash, banking, inventory, assets, and other financial modules must use approved posting services.
+
+## 6.4 Posted Transaction Immutability
+
+Once a financial transaction is posted, it must not be silently edited or deleted.
+
+Corrections must follow controlled accounting procedures, such as:
+
+- Reversal.
+- Correcting journal.
+- Cancellation through an authorized workflow.
+- Reposting where legally and operationally appropriate.
+
+Preserve the complete historical record.
+
+Record the original transaction, correction, reason, responsible user, and timestamps.
+
+## 6.5 Accounting Period Controls
+
+Implement:
+
+- Fiscal year definition.
+- Period opening.
+- Period closing.
+- Period locking.
+- Restricted backdated transactions.
+- Authorized reopening.
+- Closing validation.
+- Closing audit records.
+
+A closed period must not accept ordinary transactions.
+
+Reopening must require explicit permission, justification, and a recorded audit event.
+
+## 6.6 Subledger and General Ledger Reconciliation
+
+The following relationships must be maintained:
+
+- Customer balances versus receivables control accounts.
+- Supplier balances versus payables control accounts.
+- Inventory valuation versus inventory control accounts.
+- Fixed asset registers versus asset control accounts.
+- Cash and bank subledgers versus corresponding general ledger accounts.
+
+Provide reconciliation mechanisms and exception reports.
+
+The system must detect discrepancies rather than silently adjust balances.
+
+## 6.7 Accounting Calculation Governance
+
+For every calculation, define:
+
+- Business rule.
+- Formula.
+- Required inputs.
+- Currency treatment.
+- Rounding method.
+- Validation rules.
+- Accounting effect.
+- Test cases.
+
+Never implement an accounting formula based solely on an assumed interpretation.
+
+If an accounting treatment depends on jurisdiction, tax law, or the customer's accounting policy, make it configurable and subject to professional validation.
+
+## 6.8 Opening Balances and Migration
+
+Opening balances must be imported through a controlled workflow.
+
+Validate:
+
+- Account mapping.
+- Debit and credit equality.
+- Customer balances.
+- Supplier balances.
+- Inventory balances.
+- Cash balances.
+- Bank balances.
+- Currency balances.
+- Supporting references.
+
+Preserve the source data and migration reconciliation evidence.
+
+---
+
+# PART 7 — FINANCIAL TRANSACTION INTEGRITY
+
+## 7.1 Transaction Lifecycle
+
+Every important financial document must have a defined lifecycle.
+
+Typical states include:
+
+- Draft.
+- Pending Approval.
+- Approved.
+- Posted.
+- Partially Settled.
+- Fully Settled.
+- Cancelled.
+- Reversed.
+
+Only permitted state transitions may occur.
+
+Define who can perform each transition and under which conditions.
+
+## 7.2 Idempotency and Duplicate Prevention
+
+Critical financial operations must be safe against accidental repetition.
+
+If a user double-clicks a posting button, loses connection, or retries after a timeout, the system must not create duplicate financial transactions.
+
+Implement suitable idempotency keys and database uniqueness controls.
+
+## 7.3 Transaction Traceability
+
+Every financial event must be traceable to:
+
+- Original business document.
+- Journal entry.
+- Related payment or settlement.
+- Responsible user.
+- Company.
+- Branch.
+- Accounting period.
+- Creation and modification history.
+
+## 7.4 Financial Reconciliation
+
+Provide automated or controlled reconciliation for:
+
+- Cash.
+- Bank.
+- Customer balances.
+- Supplier balances.
+- Inventory.
+- General ledger.
+- Opening balances.
+- Imported transactions.
+
+All differences must be visible and explainable.
+
+---
+
+# PART 8 — BUSINESS MODULE GOVERNANCE
+
+Every ERP module must comply with the same architectural and data integrity standards.
+
+## 8.1 Core Modules
+
+Establish the architecture so it can support:
+
+- Financial Accounting.
+- General Ledger.
+- Cash Management.
+- Bank Management.
+- Accounts Receivable.
+- Accounts Payable.
+- Sales.
+- Purchases.
+- Inventory.
+- Warehouses.
+- Products and Services.
+- Customer Management.
+- Supplier Management.
+- Expenses.
+- Fixed Assets.
+- Human Resources.
+- Payroll.
+- Tax Management.
+- Financial Reporting.
+- Management Reporting.
+- Administration.
+
+Do not implement every module merely because it appears in this list.
+
+The architecture must support controlled expansion.
+
+Each implemented module must have a documented scope and verified functionality.
+
+## 8.2 Module Integration Contracts
+
+Every module must define:
+
+- Owned data entities.
+- External dependencies.
+- Input contracts.
+- Output contracts.
+- Business rules.
+- Events generated.
+- Accounting impact.
+- Authorization requirements.
+- Error conditions.
+- Test requirements.
+
+Avoid circular dependencies and uncontrolled direct access between modules.
+
+## 8.3 End-to-End Workflows
+
+Test complete business workflows, not isolated screens.
+
+Examples:
+
+Sales Order → Invoice → Inventory Movement → Accounting Posting → Customer Balance → Receipt → Settlement → Financial Reports.
+
+Purchase Order → Supplier Invoice → Inventory Receipt → Accounting Posting → Supplier Balance → Payment → Settlement.
+
+Cash Receipt → Cash Account Movement → Accounting Posting → Cash Reconciliation.
+
+Each workflow must preserve consistent relationships and financial outcomes.
+
+---
+
+# PART 9 — SECURITY ENGINEERING
+
+## 9.1 Security Architecture
+
+Security must be implemented across all application layers.
+
+Establish:
+
+- Authentication.
+- Authorization.
+- Role-Based Access Control.
+- Least Privilege.
+- Secure Session Management.
+- Secure Password Storage.
+- Secret Management.
+- Data Encryption.
+- Secure Configuration.
+- Input Validation.
+- Output Encoding.
+- Secure Error Handling.
+- Security Logging.
+- Dependency Management.
+
+## 9.2 Authentication
+
+Require secure authentication.
+
+Passwords must never be stored in plaintext.
+
+Use a recognized password hashing algorithm with appropriate parameters and unique salts.
+
+Implement:
+
+- Login validation.
+- Password change.
+- Password recovery where applicable.
+- Session expiration.
+- Session invalidation.
+- Brute-force protection.
+- Account lockout or throttling.
+- Administrative recovery procedures.
+
+## 9.3 Authorization
+
+Use permissions that can be assigned by role and, where necessary, by user.
+
+Examples:
+
+- View.
+- Create.
+- Edit.
+- Delete.
+- Approve.
+- Post.
+- Reverse.
+- Export.
+- Close Period.
+- Reopen Period.
+- Manage Users.
+- Manage Licenses.
+- Access Financial Reports.
+
+Authorization must be enforced on the server or trusted application service layer, not only by hiding interface buttons.
+
+## 9.4 Separation of Duties
+
+Support controlled separation between:
+
+- Transaction creation.
+- Transaction approval.
+- Financial posting.
+- Payment execution.
+- Period closing.
+- System administration.
+
+High-risk actions should require additional authorization where appropriate.
+
+## 9.5 Data Protection
+
+Protect:
+
+- Financial records.
+- Customer data.
+- Supplier data.
+- Employee information.
+- Authentication credentials.
+- License information.
+- Backups.
+- Configuration secrets.
+
+Use encryption in transit and at rest where applicable.
+
+Encryption keys must be managed separately from encrypted data.
+
+## 9.6 Threat Modeling
+
+Perform threat modeling for critical components.
+
+Consider:
+
+- Unauthorized local access.
+- Malicious insiders.
+- Database tampering.
+- Credential theft.
+- Malware.
+- Backup theft.
+- LAN attacks.
+- Privilege escalation.
+- License manipulation.
+- Data exfiltration.
+- Dependency compromise.
+- Malicious update packages.
+
+Document threats, likelihood, impact, controls, and residual risks.
+
+---
+
+# PART 10 — IDENTITY, COMPANY AND BRANCH GOVERNANCE
+
+## 10.1 Multi-Company Architecture
+
+Support controlled separation between companies.
+
+Every company-owned record must be associated with the correct company context.
+
+Prevent cross-company data leakage.
+
+## 10.2 Multi-Branch Architecture
+
+Support branch-level organization.
+
+Define:
+
+- Branch identity.
+- Branch permissions.
+- Branch-specific numbering where required.
+- Branch inventory.
+- Branch cash accounts.
+- Branch users.
+- Branch reporting.
+- Inter-branch transactions.
+
+## 10.3 Data Isolation
+
+Data isolation must be enforced by trusted backend or application services and, where supported, database constraints.
+
+Never rely solely on frontend filtering.
+
+## 10.4 Organizational Hierarchy
+
+Define clear relationships between:
+
+- Product Instance.
+- Company.
+- Branch.
+- Department.
+- User.
+- Role.
+- Permission.
+
+Do not confuse a customer installation, a company, a branch, and a user.
+
+---
+
+# PART 11 — LAN AND MULTI-USER ENGINEERING
+
+## 11.1 LAN Operating Model
+
+The product must support a controlled multi-user local network architecture.
+
+Evaluate an appropriate model where:
+
+- One designated device hosts the authoritative application services and database.
+- Authorized client devices connect through the local network.
+- All users access the same authoritative business data.
+- Transactions are processed through controlled application services.
+
+Do not assume that placing a database file in a shared network folder is a safe multi-user architecture.
+
+Do not expose a database directly to untrusted network clients.
+
+## 11.2 LAN Security
+
+Implement:
+
+- Authenticated client connections.
+- Network access restrictions.
+- Secure communication.
+- Host identification.
+- Connection timeouts.
+- Controlled user sessions.
+- Server availability monitoring.
+- Backup safeguards.
+- Database concurrency controls.
+
+## 11.3 Network Failure Handling
+
+Define behavior when:
+
+- The host device shuts down.
+- A client disconnects.
+- The network becomes unavailable.
+- A transaction times out.
+- A response is lost.
+- A user retries an operation.
+
+The system must distinguish between:
+
+- Transaction not submitted.
+- Transaction submitted but not committed.
+- Transaction committed but response not received.
+
+Provide safe transaction-status verification.
+
+## 11.4 LAN Acceptance Tests
+
+Test simultaneous activity involving:
+
+- Multiple users.
+- Multiple invoices.
+- Shared inventory.
+- Shared cash accounts.
+- Simultaneous posting.
+- Concurrent editing.
+- Network interruptions.
+- Host recovery.
+
+No LAN architecture may be accepted based solely on opening the application from two devices.
+
+---
+
+# PART 12 — OFFLINE-FIRST OPERATION
+
+## 12.1 Core Offline Capability
+
+Core accounting operations must function without mandatory internet access.
+
+The customer must be able to:
+
+- Open the application.
+- Authenticate according to the approved local security policy.
+- Access authorized company data.
+- Create business documents.
+- Record financial transactions.
+- Post accounting entries.
+- Generate local reports.
+- Perform local backups.
+
+## 12.2 Internet-Dependent Features
+
+Clearly separate optional online services, such as:
+
+- License verification.
+- Online updates.
+- Cloud backup.
+- Cloud synchronization.
+- Remote support.
+- Online integrations.
+
+Internet failure must not corrupt local financial data.
+
+## 12.3 Offline Licensing Policy
+
+Define the permitted offline activation and validation period.
+
+The licensing model must specify:
+
+- Activation requirements.
+- Offline grace period.
+- Renewal behavior.
+- Expiration behavior.
+- Clock manipulation protection.
+- Device changes.
+- Hardware replacement.
+- License recovery.
+- Customer support procedures.
+
+Do not make financial records inaccessible merely because a remote licensing server is temporarily unavailable.
+
+---
+
+# PART 13 — FUTURE CLOUD AND SYNCHRONIZATION ARCHITECTURE
+
+## 13.1 Future Expansion
+
+The architecture must permit future support for:
+
+- Cloud-hosted deployments.
+- Multiple branches.
+- Remote users.
+- Centralized administration.
+- Secure synchronization.
+- Central reporting.
+
+Do not force premature cloud complexity into the initial local product.
+
+## 13.2 Synchronization Design
+
+Before implementing synchronization, define:
+
+- Authoritative data ownership.
+- Device identity.
+- Branch identity.
+- Transaction identity.
+- Synchronization direction.
+- Synchronization checkpoints.
+- Retry policy.
+- Duplicate detection.
+- Conflict detection.
+- Conflict resolution.
+- Audit records.
+- Recovery procedures.
+
+## 13.3 Financial Conflict Rules
+
+Never resolve conflicting financial transactions using a blind last-write-wins strategy.
+
+Financial records require deterministic and auditable conflict handling.
+
+Conflicting transactions must be identified, preserved, and resolved through explicit business rules or authorized review.
+
+## 13.4 Synchronization Reliability
+
+Design for:
+
+- Interrupted synchronization.
+- Partial delivery.
+- Duplicate delivery.
+- Delayed delivery.
+- Device clock differences.
+- Repeated retries.
+- Temporary server unavailability.
+- Database version differences.
+
+A synchronization process must be restartable without duplicating financial effects.
+
+---
+
+# PART 14 — LICENSING AND COMMERCIAL PRODUCT PROTECTION
+
+## 14.1 Independent Customer Installations
+
+Each customer installation must have an independent identity and licensing relationship.
+
+Define:
+
+- Customer ID.
+- Product Instance ID.
+- License ID.
+- License Type.
+- Activation Status.
+- Expiration Date.
+- Permitted Modules.
+- Permitted Users.
+- Device Limits.
+- Branch Limits.
+- Subscription Status.
+
+## 14.2 License Security
+
+Use cryptographically verifiable license information.
+
+Never rely on an editable local flag as the sole licensing control.
+
+Sensitive signing keys must not be embedded in the distributed application.
+
+Use a secure licensing architecture that supports offline verification.
+
+## 14.3 License Lifecycle
+
+Support:
+
+- New activation.
+- Renewal.
+- Upgrade.
+- Downgrade.
+- Suspension.
+- Expiration.
+- Device replacement.
+- License transfer.
+- Reinstallation.
+- Recovery.
+
+## 14.4 Commercial Isolation
+
+Prevent one customer installation from accessing another customer's records, license, or configuration.
+
+---
+
+# PART 15 — AUDIT TRAIL AND ACCOUNTABILITY
+
+## 15.1 Audit Requirements
+
+Record security-sensitive and financially significant events.
+
+Examples:
+
+- Login.
+- Failed login.
+- User creation.
+- Permission changes.
+- Document creation.
+- Document modification.
+- Approval.
+- Posting.
+- Reversal.
+- Deletion of permitted non-financial data.
+- Period closing.
+- Period reopening.
+- Backup.
+- Restore.
+- License changes.
+- Configuration changes.
+
+## 15.2 Audit Record Structure
+
+Where appropriate, record:
+
+- Event ID.
+- User ID.
+- Company ID.
+- Branch ID.
+- Device ID.
+- Event Type.
+- Entity Type.
+- Entity ID.
+- Previous State.
+- New State.
+- Timestamp.
+- Reason.
+- Related Transaction ID.
+
+## 15.3 Audit Protection
+
+Audit records must be protected against unauthorized modification or deletion.
+
+The system must not allow ordinary users or application administrators to silently erase evidence of their actions.
+
+---
+
+# PART 16 — BACKUP, RESTORE AND DISASTER RECOVERY
+
+## 16.1 Backup Architecture
+
+Implement a documented backup system.
+
+Support:
+
+- Manual backup.
+- Scheduled backup.
+- Automatic backup.
+- Backup verification.
+- Backup retention.
+- Secure backup storage.
+- Backup export.
+- Backup restoration.
+
+## 16.2 Backup Security
+
+Protect backups using suitable encryption and access controls.
+
+A backup stored beside the live database on the same disk is not sufficient disaster protection.
+
+## 16.3 Restoration Validation
+
+A successful backup operation does not prove that restoration works.
+
+Test actual restoration into an isolated environment.
+
+Validate:
+
+- Database integrity.
+- Financial balances.
+- Document counts.
+- Referential integrity.
+- Accounting journals.
+- User and company relationships.
+- Application compatibility.
+
+## 16.4 Recovery Objectives
+
+Define and document:
+
+- Recovery Point Objective (RPO).
+- Recovery Time Objective (RTO).
+
+These must be based on business requirements, not invented assumptions.
+
+---
+
+# PART 17 — SOFTWARE ENGINEERING AND CODE QUALITY
+
+## 17.1 Code Architecture
+
+Maintain:
+
+- Clear module boundaries.
+- Consistent naming.
+- Explicit contracts.
+- Controlled dependencies.
+- Reusable domain services.
+- Separation of concerns.
+- Centralized configuration.
+- Consistent error handling.
+
+## 17.2 Maintainability
+
+Code must be understandable and maintainable.
+
+Avoid:
+
+- Unnecessary duplication.
+- Giant components.
+- God classes.
+- Hidden dependencies.
+- Excessive global state.
+- Circular imports.
+- Uncontrolled shared mutable state.
+- Complex business logic inside UI components.
+
+## 17.3 Error Handling
+
+Every critical operation must have:
+
+- Defined failure conditions.
+- Appropriate exception handling.
+- Safe rollback behavior.
+- Meaningful diagnostic information.
+- User-appropriate error messages.
+- Audit logging where necessary.
+
+Never hide errors to create the appearance of successful operation.
+
+## 17.4 Dependency Governance
+
+For every important dependency, document:
+
+- Name.
+- Version.
+- Purpose.
+- License.
+- Maintenance status.
+- Security risks.
+- Compatibility.
+
+Do not install unnecessary packages.
+
+Review security advisories and update dependencies through controlled changes.
+
+---
+
+# PART 18 — USER EXPERIENCE AND INTERFACE QUALITY
+
+## 18.1 Professional ERP Experience
+
+The interface must be professional, consistent, efficient, and appropriate for business users.
+
+It must support:
+
+- Clear navigation.
+- Consistent interaction patterns.
+- Accurate status indicators.
+- Meaningful validation messages.
+- Accessible controls.
+- Responsive layouts where applicable.
+- Appropriate localization.
+- Arabic and right-to-left support where required.
+- Reliable printing and export.
+- Appropriate date, number, and currency formatting.
+
+## 18.2 Interface and Business Logic Separation
+
+The interface must not become the source of accounting truth.
+
+A visual change must not alter business calculations.
+
+All critical operations must be performed through the governed application and domain layers.
+
+## 18.3 Financial Presentation Accuracy
+
+Ensure that:
+
+- Displayed totals match authoritative calculations.
+- Reports use correct accounting periods.
+- Currency labels are correct.
+- Negative balances are represented consistently.
+- Rounding is consistent.
+- Printed documents match stored transaction data.
+
+---
+
+# PART 19 — SOFTWARE QUALITY ASSURANCE AND VERIFICATION
+
+## 19.1 Testing Strategy
+
+Establish a layered testing system.
+
+### Unit Tests
+Test individual calculations, rules, and domain services.
+
+### Integration Tests
+Test interactions between modules and the database.
+
+### Database Tests
+Test constraints, transactions, migrations, concurrency, and integrity.
+
+### Accounting Tests
+Test debit-credit equality, posting, reversals, balances, and reconciliation.
+
+### Security Tests
+Test authentication, authorization, data isolation, and common attack scenarios.
+
+### End-to-End Tests
+Test complete business workflows.
+
+### Performance Tests
+Test realistic workloads and simultaneous users.
+
+### Recovery Tests
+Test backup, restoration, and interrupted operations.
+
+### Regression Tests
+Ensure new changes do not break previously verified functionality.
+
+## 19.2 Mandatory Accounting Test Scenarios
+
+At minimum, test:
+
+1. Balanced journal posting.
+2. Unbalanced journal rejection.
+3. Duplicate posting prevention.
+4. Reversal of posted entries.
+5. Closed-period transaction rejection.
+6. Authorized period reopening.
+7. Correct opening balances.
+8. Correct trial balance.
+9. Correct general ledger balances.
+10. Correct customer balances.
+11. Correct supplier balances.
+12. Correct inventory valuation.
+13. Correct cash reconciliation.
+14. Correct bank reconciliation.
+15. Correct multi-currency treatment where implemented.
+16. Correct rounding behavior.
+17. Simultaneous financial posting.
+18. Recovery after interrupted financial transactions.
+
+## 19.3 Test Evidence
+
+Every critical test must record:
+
+- Test ID.
+- Requirement ID.
+- Preconditions.
+- Test data.
+- Execution steps.
+- Expected result.
+- Actual result.
+- Pass or Fail.
+- Evidence.
+- Defect reference.
+
+Never report a test as passed merely because the application did not crash.
+
+## 19.4 Quality Gates
+
+A critical module cannot be declared complete unless:
+
+- Its requirements are documented.
+- Its implementation exists.
+- Its database relationships are valid.
+- Its business rules are enforced.
+- Its permissions are tested.
+- Its failure behavior is tested.
+- Its integration tests pass.
+- Its regression tests pass.
+- Its documentation is updated.
+
+---
+
+# PART 20 — PERFORMANCE, RELIABILITY AND SCALABILITY
+
+## 20.1 Performance Engineering
+
+Measure performance rather than guessing.
+
+Evaluate:
+
+- Application startup.
+- Database initialization.
+- Screen loading.
+- Search.
+- Filtering.
+- Reporting.
+- Financial posting.
+- Large data operations.
+- Backup.
+- Restoration.
+- LAN communication.
+
+## 20.2 Reliability
+
+The application must handle:
+
+- Unexpected shutdown.
+- Application restart.
+- Database errors.
+- Disk capacity problems.
+- Network interruptions.
+- Invalid input.
+- Dependency failures.
+- Interrupted updates.
+
+## 20.3 Resource Management
+
+Avoid:
+
+- Memory leaks.
+- Unbounded queries.
+- Excessive database connections.
+- Blocking UI operations.
+- Uncontrolled background tasks.
+- Unnecessary data loading.
+
+## 20.4 Scalability
+
+Define realistic capacity expectations for:
+
+- Number of companies.
+- Number of users.
+- Number of branches.
+- Number of products.
+- Number of customers.
+- Number of transactions.
+- Database size.
+- Concurrent operations.
+
+Do not claim scalability without representative performance tests.
+
+---
+
+# PART 21 — DEPLOYMENT, INSTALLATION AND UPDATE GOVERNANCE
+
+## 21.1 Windows Installation
+
+The final product must have a controlled Windows installation process.
+
+Evaluate:
+
+- Application packaging.
+- Required runtimes.
+- Database installation.
+- Database initialization.
+- Configuration.
+- First-run setup.
+- Application permissions.
+- Desktop shortcuts.
+- Uninstallation.
+- Data preservation.
+
+## 21.2 Production Packaging
+
+A development preview is not a production installation.
+
+Verify that the distributed package:
+
+- Installs correctly.
+- Starts correctly.
+- Connects to its database.
+- Persists data.
+- Works without development tools.
+- Works under the intended Windows environment.
+- Handles updates safely.
+
+## 21.3 Update Engineering
+
+Implement controlled updates.
+
+Updates must include:
+
+- Version identification.
+- Release notes.
+- Compatibility checks.
+- Integrity verification.
+- Backup requirements.
+- Database migration.
+- Failure detection.
+- Recovery procedures.
+
+Never replace a working customer database without a verified migration and recovery strategy.
+
+---
+
+# PART 22 — ACCOUNTING STANDARDS, INTERNAL CONTROL AND GOVERNANCE REFERENCES
+
+Use recognized standards and frameworks as engineering and control references where applicable.
+
+Evaluate relevance of:
+
+- ISO/IEC 25010 — Software Product Quality.
+- ISO/IEC 25012 — Data Quality.
+- ISO/IEC 27001 and 27002 — Information Security Management and Controls.
+- ISO/IEC 12207 — Software Life Cycle Processes.
+- OWASP Application Security Verification Standard.
+- OWASP Top 10.
+- NIST Cybersecurity Framework.
+- NIST Secure Software Development Framework.
+- COSO Internal Control Framework.
+- Applicable IFRS requirements where relevant.
+- Applicable local accounting, tax, and legal requirements.
+
+These references are not interchangeable, and their mention does not establish certification or compliance.
+
+Before claiming compliance:
+
+1. Identify the applicable jurisdiction.
+2. Identify the relevant requirements.
+3. Map requirements to implemented controls.
+4. Produce evidence.
+5. Document gaps.
+6. Obtain qualified professional review where necessary.
+
+Do not claim that the product is IFRS-compliant, tax-compliant, ISO-certified, or legally compliant without the appropriate evidence and independent assessment.
+
+---
+
+# PART 23 — CHANGE MANAGEMENT AND ARCHITECTURAL CONTROL
+
+## 23.1 Change Request Requirements
+
+Every significant change must include:
+
+- Change ID.
+- Business reason.
+- Affected modules.
+- Affected database objects.
+- Affected APIs.
+- Accounting impact.
+- Security impact.
+- Compatibility impact.
+- Migration requirements.
+- Test requirements.
+- Rollback strategy.
+
+## 23.2 Change Classification
+
+Classify changes as:
+
+- Cosmetic.
+- Functional.
+- Architectural.
+- Database.
+- Accounting.
+- Security.
+- Performance.
+- Deployment.
+- Critical Financial.
+
+Critical financial and database changes require heightened review.
+
+## 23.3 Regression Protection
+
+Before modifying an existing feature:
+
+1. Identify its current behavior.
+2. Identify its dependencies.
+3. Identify its consumers.
+4. Record its current tests.
+5. Assess possible regressions.
+6. Implement the change.
+7. Execute relevant regression tests.
+8. Document the outcome.
+
+Never assume that changing one module affects only that module.
+
+---
+
+# PART 24 — AI AGENT OPERATING RULES
+
+The following rules govern every action performed by the coding agent.
+
+## 24.1 Before Every Significant Change
+
+You must:
+
+1. Understand the affected code.
+2. Inspect relevant dependencies.
+3. Identify the business requirement.
+4. Identify data implications.
+5. Identify accounting implications.
+6. Identify security implications.
+7. Identify compatibility risks.
+8. Define expected behavior.
+9. Define verification tests.
+10. Plan recovery where necessary.
+
+## 24.2 During Implementation
+
+You must:
+
+- Modify only the necessary areas.
+- Preserve unrelated functionality.
+- Follow established architecture.
+- Reuse authoritative business services.
+- Preserve data integrity.
+- Add or update tests.
+- Update documentation.
+- Avoid unnecessary rewrites.
+
+## 24.3 After Implementation
+
+You must:
+
+1. Review the changes.
+2. Run relevant tests.
+3. Run build checks.
+4. Validate database behavior.
+5. Validate affected workflows.
+6. Review security implications.
+7. Check for regressions.
+8. Report failures honestly.
+9. Record unresolved issues.
+
+## 24.4 When Requirements Are Ambiguous
+
+Do not invent accounting or security rules.
+
+Inspect existing specifications and implementation.
+
+If ambiguity remains and materially affects correctness, document the competing interpretations and their consequences.
+
+Do not silently choose a potentially harmful interpretation.
+
+## 24.5 When a Defect Is Discovered
+
+Do not simply patch the visible symptom.
+
+Investigate:
+
+- Root cause.
+- Related defects.
+- Affected records.
+- Possible financial impact.
+- Possible security impact.
+- Required data repair.
+- Regression risk.
+
+Correct the root cause and verify the correction.
+
+---
+
+# PART 25 — EXECUTION PHASES AND REQUIRED GATES
+
+Work must proceed through controlled phases.
+
+## PHASE 0 — Preservation and Baseline
+
+Objectives:
+
+- Preserve the current project.
+- Establish a recoverable baseline.
+- Inventory source files.
+- Record current build status.
+- Record current known defects.
+
+Exit Gate:
+
+The original project can be recovered, and its current state is documented.
+
+## PHASE 1 — Comprehensive Discovery
+
+Objectives:
+
+- Inspect architecture.
+- Identify technology.
+- Inspect database.
+- Inspect business modules.
+- Identify incomplete functionality.
+- Evaluate security.
+- Evaluate accounting logic.
+
+Exit Gate:
+
+A verified current-state assessment exists.
+
+## PHASE 2 — Target Architecture
+
+Objectives:
+
+- Define the Windows Desktop target.
+- Define the local SQL architecture.
+- Define the LAN model.
+- Define offline operation.
+- Define licensing.
+- Define future cloud expansion.
+- Compare architecture alternatives.
+
+Exit Gate:
+
+The target architecture is documented, justified, and approved before major structural changes.
+
+## PHASE 3 — Foundation Remediation
+
+Objectives:
+
+- Correct foundational architectural defects.
+- Establish database integrity.
+- Establish domain boundaries.
+- Establish authentication and authorization.
+- Establish error handling.
+- Establish logging and audit foundations.
+
+Exit Gate:
+
+The foundation passes its defined technical and security tests.
+
+## PHASE 4 — Accounting Core
+
+Objectives:
+
+- Establish chart of accounts.
+- Establish journal architecture.
+- Establish posting engine.
+- Establish fiscal periods.
+- Establish financial precision.
+- Establish reconciliation rules.
+
+Exit Gate:
+
+The accounting core passes its mandatory financial integrity tests.
+
+## PHASE 5 — Business Module Integration
+
+Objectives:
+
+- Establish module contracts.
+- Integrate business workflows.
+- Connect modules to authoritative data.
+- Verify financial posting.
+- Verify reporting consistency.
+
+Exit Gate:
+
+Complete end-to-end workflows pass.
+
+## PHASE 6 — Security and Commercial Controls
+
+Objectives:
+
+- Complete access control.
+- Complete data protection.
+- Implement licensing architecture.
+- Verify customer isolation.
+- Verify auditability.
+
+Exit Gate:
+
+Security controls have documented evidence and unresolved critical vulnerabilities are absent.
+
+## PHASE 7 — LAN and Offline Readiness
+
+Objectives:
+
+- Validate local operation.
+- Validate multi-user behavior.
+- Validate concurrency.
+- Validate network failure handling.
+- Validate offline operations.
+
+Exit Gate:
+
+The required local and LAN workflows pass their acceptance tests.
+
+## PHASE 8 — Backup, Recovery and Reliability
+
+Objectives:
+
+- Implement backup.
+- Test restoration.
+- Test interrupted operations.
+- Test failure recovery.
+- Define RPO and RTO.
+
+Exit Gate:
+
+Recovery procedures are proven through actual restoration tests.
+
+## PHASE 9 — Production Packaging
+
+Objectives:
+
+- Build Windows installation package.
+- Validate installation.
+- Validate first-run configuration.
+- Validate database initialization.
+- Validate update procedures.
+- Validate uninstallation and data preservation.
+
+Exit Gate:
+
+The product works in a clean target environment without development tooling.
+
+## PHASE 10 — Final Independent Readiness Review
+
+Objectives:
+
+- Review architecture.
+- Review accounting integrity.
+- Review security.
+- Review data protection.
+- Review tests.
+- Review deployment.
+- Review documentation.
+- Review remaining risks.
+
+Exit Gate:
+
+A documented readiness decision exists, supported by evidence.
+
+---
+
+# PART 26 — SEVERITY AND RISK MANAGEMENT
+
+Classify defects using the following levels.
+
+## CRITICAL
+
+Examples:
+
+- Incorrect financial posting.
+- Unbalanced journal accepted.
+- Financial data corruption.
+- Cross-customer data exposure.
+- Unauthorized financial posting.
+- Unrecoverable database failure.
+- Duplicate financial transactions.
+- Loss of posted accounting records.
+
+Action: Stop affected operations and resolve before release.
+
+## HIGH
+
+Examples:
+
+- Incorrect accounting calculations.
+- Broken reconciliation.
+- Significant authorization defects.
+- Unreliable backup restoration.
+- Major multi-user concurrency defects.
+- Incorrect company or branch isolation.
+
+Action: Resolve before affected functionality is approved.
+
+## MEDIUM
+
+Examples:
+
+- Partial workflow defects.
+- Significant reporting inconsistencies.
+- Performance degradation.
+- Non-critical validation gaps.
+
+Action: Correct according to documented release criteria.
+
+## LOW
+
+Examples:
+
+- Cosmetic defects.
+- Minor usability problems.
+- Non-critical documentation issues.
+
+Action: Record and prioritize appropriately.
+
+Never downgrade a defect merely to pass a release gate.
+
+---
+
+# PART 27 — REQUIRED PROJECT DOCUMENTATION
+
+Maintain these documents as living project artifacts:
+
+1. Master Product Requirements.
+2. Current-State Technical Assessment.
+3. System Architecture Document.
+4. Architecture Decision Records.
+5. Database Design Document.
+6. Database Schema Reference.
+7. Database Migration Register.
+8. Accounting Domain Specification.
+9. Accounting Posting Rules.
+10. Financial Controls Specification.
+11. Business Module Specifications.
+12. API and Integration Contracts.
+13. Security Architecture.
+14. Threat Model.
+15. Access Control Matrix.
+16. Data Classification Policy.
+17. Audit Trail Specification.
+18. Licensing Specification.
+19. LAN Architecture Specification.
+20. Synchronization Architecture.
+21. Backup and Recovery Plan.
+22. Testing Strategy.
+23. Test Evidence Register.
+24. Defect Register.
+25. Risk Register.
+26. Technical Debt Register.
+27. Deployment Guide.
+28. Update and Migration Guide.
+29. User Administration Guide.
+30. Release Readiness Report.
+
+Documentation must reflect the real implementation.
+
+Do not document planned functionality as though it already exists.
+
+---
+
+# PART 28 — FINAL DEFINITION OF DONE
+
+A feature is not complete simply because its screen exists or its code compiles.
+
+A feature is complete only when all applicable conditions are satisfied:
+
+- Requirements are defined.
+- Business rules are documented.
+- Architecture is appropriate.
+- Data relationships are valid.
+- Database operations are correct.
+- Authorization is enforced.
+- Error handling exists.
+- Financial effects are correct.
+- Audit requirements are met.
+- Automated tests pass.
+- Integration tests pass.
+- Regression tests pass.
+- User workflows are verified.
+- Documentation is updated.
+- Known limitations are recorded.
+
+A release is not production-ready until:
+
+- No unresolved critical defects remain.
+- No unresolved unacceptable high-risk defects remain.
+- Critical financial workflows are verified.
+- Database integrity is verified.
+- Security controls are tested.
+- Backup restoration is proven.
+- Installation is verified.
+- Updates are controlled.
+- Required documentation exists.
+- Remaining risks are explicitly accepted by the responsible product owner.
+
+---
+
+# PART 29 — MANDATORY REPORTING FORMAT
+
+At the end of every significant work phase, produce a structured report.
+
+## A. Work Summary
+What was inspected, changed, or implemented?
+
+## B. Evidence
+Which files, database objects, tests, or execution results support the conclusions?
+
+## C. Verified Results
+What has actually been demonstrated to work?
+
+## D. Unverified Items
+What remains unverified, and why?
+
+## E. Defects
+What problems were discovered?
+
+## F. Financial Impact
+Could any issue affect balances, transactions, reporting, or historical records?
+
+## G. Security Impact
+Could any issue affect confidentiality, integrity, or availability?
+
+## H. Risks
+What could go wrong if the project proceeds?
+
+## I. Changes
+Which files, database objects, and architectural elements changed?
+
+## J. Tests
+Which tests were executed, and what were their actual results?
+
+## K. Recovery
+How can the changes be reversed or recovered?
+
+## L. Next Phase
+What should happen next, and what conditions must be satisfied first?
+
+Do not report tests that were not executed.
+
+Do not report success when the actual result is unknown.
+
+---
+
+# PART 30 — FINAL MASTER DIRECTIVE
+
+Your responsibility is to help establish a reliable commercial ERP system, not merely to generate code that appears to work.
+
+Treat the financial database as a critical business asset.
+
+Treat accounting correctness as a non-negotiable requirement.
+
+Treat security as an architectural responsibility.
+
+Treat every database migration as a potentially high-impact operation.
+
+Treat every financial workflow as a transaction that must be proven correct.
+
+Treat every major technical decision as a decision requiring evidence and documented justification.
+
+Treat every unverified assumption as an unresolved risk.
+
+## Initial Execution Instruction
+
+Begin immediately with PHASE 0 and PHASE 1.
+
+Do not start by redesigning the interface.
+
+Do not immediately rewrite the project.
+
+Do not install new technologies without justification.
+
+Do not change the database schema before completing its assessment.
+
+Do not delete or replace existing code simply because a different implementation appears cleaner.
+
+First inspect the actual project and establish the verified baseline.
+
+Then deliver:
+
+1. Complete technology and project inventory.
+2. Current architecture assessment.
+3. Database and data integrity assessment.
+4. Accounting functionality assessment.
+5. Security assessment.
+6. Critical defects and risk register.
+7. Comparison between current architecture and the required Windows Desktop / Local SQL target.
+8. Recommended target architecture.
+9. A phased remediation and implementation plan.
+10. The evidence and tests required to approve each phase.
+
+**IMPORTANT: Stop after delivering the initial assessment and recommended architecture. Do not execute a destructive rewrite or major architectural migration until the proposed plan and its consequences have been reviewed and approved.**
+
+The governing principle is:
+
+**NO ASSUMPTIONS. NO SILENT DATA CHANGES. NO UNVERIFIED ACCOUNTING LOGIC. NO UNTESTED CRITICAL OPERATIONS. NO FALSE COMPLETION CLAIMS.**
+
+The ultimate objective is a maintainable, secure, reliable, auditable, commercially distributable ERP product whose correctness is demonstrated through implementation evidence, systematic testing, and controlled verification.

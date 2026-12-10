@@ -1,0 +1,279 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: #0f172a;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: auto;
+  }
+
+  @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 2dppx) {
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  }
+
+  .font-display {
+    font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    font-weight: 700;
+  }
+
+  /* Enterprise Display Font for Row 1 Top Ribbon */
+  .font-ribbon {
+    font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    font-weight: 700;
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", "Tajawal", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Signature Asymmetric Jewel-Cut Silhouettes (أطراف غير متساوية) */
+.erp-asym-keycap {
+  border-radius: 18px 5px 18px 5px;
+}
+
+.erp-asym-btn {
+  border-radius: 14px 4px 14px 4px;
+}
+
+.erp-asym-btn-sm {
+  border-radius: 10px 3px 10px 3px;
+}
+
+.erp-asym-input {
+  border-radius: 10px 3px 10px 3px;
+}
+
+/* Pure Snow-White Fullscreen Workspace Canvas */
+.erp-canvas {
+  background-color: #ffffff;
+}
+
+/* Row 1 Unified Pure Snow-White Crown with Subtle Filigree Lattice */
+.erp-ribbon-crown {
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231D4ED8' stroke-opacity='0.065' stroke-width='0.8'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='10' stroke='%230284C7' stroke-opacity='0.055'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+/* Row 2 Unified Pure Snow-White Shortcut Rail */
+.erp-shortcut-rail {
+  background-color: #ffffff;
+}
+
+/* Row 3 Unified Pure Snow-White Open Tabs Track */
+.erp-tab-rail {
+  background-color: #ffffff;
+}
+
+/* Sharp Sapphire-Indigo Hairline Joinery Rule */
+.erp-filigree-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(203, 213, 225, 0.55) 0%,
+    rgba(37, 99, 235, 0.5) 28%,
+    rgba(67, 56, 202, 0.62) 50%,
+    rgba(37, 99, 235, 0.5) 72%,
+    rgba(203, 213, 225, 0.55) 100%
+  );
+}
+
+/* Snow-White Asymmetric Keycap Over Pure White Crown (Dual-Layer Specular Material) */
+.erp-keycap {
+  background: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
+  border: 1px solid #d2ddef;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    inset 0 -1px 0 rgba(203, 217, 238, 0.42),
+    0 1px 2px rgba(15, 23, 42, 0.055),
+    0 8px 18px -10px rgba(30, 58, 138, 0.14);
+}
+
+.erp-keycap:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  border-color: #60a5fa;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    inset 0 -1px 0 rgba(147, 197, 253, 0.45),
+    0 3px 6px -1px rgba(29, 78, 216, 0.12),
+    0 12px 24px -10px rgba(37, 99, 235, 0.18);
+}
+
+/* Active Snow-White Keycap with Crisp Royal-Sapphire Rim */
+.erp-keycap-active {
+  background: linear-gradient(180deg, #ffffff 0%, #f6faff 100%);
+  border: 1.5px solid #2563eb;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    inset 0 -1.5px 0 rgba(37, 99, 235, 0.14),
+    0 2px 6px rgba(29, 78, 216, 0.14),
+    0 12px 26px -10px rgba(37, 99, 235, 0.24);
+}
+
+/* Inside-Card Colored Active Action CTA (Vibrant Luminous Sapphire) */
+.erp-btn-primary {
+  background: linear-gradient(180deg, #3b82f6 0%, #2563eb 55%, #1d4ed8 100%);
+  border: 1px solid #1d4ed8;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    0 1px 2px rgba(15, 23, 42, 0.1),
+    0 6px 14px -4px rgba(37, 99, 235, 0.44);
+}
+
+.erp-btn-primary:hover {
+  background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 60%, #1e40af 100%);
+  border-color: #1e40af;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.34),
+    0 2px 4px rgba(15, 23, 42, 0.12),
+    0 8px 18px -4px rgba(29, 78, 216, 0.5);
+}
+
+.erp-btn-primary:active,
+.erp-btn-secondary:active {
+  transform: translateY(0.5px);
+}
+
+/* Inside-Card Crisp White Secondary / Inactive Button */
+.erp-btn-secondary {
+  background: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
+  border: 1px solid #d1ddef;
+  color: #1e293b;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 1px 2px rgba(15, 23, 42, 0.055),
+    0 3px 6px -4px rgba(30, 58, 138, 0.1);
+}
+
+.erp-btn-secondary:hover {
+  background: #ffffff;
+  border-color: #3b82f6;
+  color: #1d4ed8;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 2px 6px -1px rgba(37, 99, 235, 0.18);
+}
+
+/* Executive Focal Anchor Band (Midnight Sapphire Ceramic Contrast Anchor) */
+.erp-executive-anchor {
+  background:
+    radial-gradient(480px 180px at 12% 0%, rgba(56, 189, 248, 0.22), transparent 64%),
+    radial-gradient(360px 160px at 90% 100%, rgba(59, 130, 246, 0.24), transparent 60%),
+    linear-gradient(135deg, #0f172a 0%, #172554 54%, #1e3a8a 100%);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.35);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Precision Architectural Blueprint Surface for Empty Window Frames */
+.erp-blueprint-grid {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to left, rgba(37, 99, 235, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Machined Alabaster-Porcelain Card Elevation Over Pure White Canvas */
+.erp-panel {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafe 100%);
+  border: 1px solid #d2dfef;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    inset 0 -1px 0 rgba(209, 222, 240, 0.35),
+    0 1px 3px rgba(15, 23, 42, 0.045),
+    0 14px 30px -16px rgba(29, 78, 216, 0.13);
+}
+
+/* Luminous Azure Focal Panel Over Pure White Canvas */
+.erp-hero-panel {
+  background:
+    radial-gradient(620px 240px at 88% 0%, rgba(37, 99, 235, 0.05), transparent 64%),
+    radial-gradient(460px 200px at 8% 100%, rgba(14, 165, 233, 0.045), transparent 60%),
+    linear-gradient(180deg, #fcfdff 0%, #f5f8fe 100%);
+  border: 1px solid #bfd3f0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 2px 4px rgba(15, 23, 42, 0.045),
+    0 18px 36px -16px rgba(29, 78, 216, 0.17);
+}
+
+/* Signature Jewel-Cut Executive Totals Deck */
+.erp-totals-shell {
+  border-radius: 22px 7px 22px 7px;
+  background: #ffffff;
+  border: 1px solid #c9daf0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 1px 3px rgba(15, 23, 42, 0.04),
+    0 18px 38px -18px rgba(29, 78, 216, 0.18);
+}
+
+/* Luminous Flagship Wing Surface inside Executive Totals Deck */
+.erp-flagship-wing {
+  background:
+    radial-gradient(280px 140px at 0% 0%, rgba(37, 99, 235, 0.045), transparent 70%),
+    radial-gradient(240px 140px at 100% 100%, rgba(16, 185, 129, 0.04), transparent 70%),
+    linear-gradient(180deg, #fbfdff 0%, #f3f7fe 100%);
+}
+
+/* Ultra-Light Porcelain Card Header Band */
+.erp-panel-header {
+  background: linear-gradient(180deg, #f9fbff 0%, #f2f6fd 100%);
+  border-bottom: 1px solid #d7e2f3;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Soft Recessed Track / Well for Segmented Controls & Breakdowns */
+.erp-well {
+  background: linear-gradient(180deg, #f1f5fc 0%, #f6f9fe 100%);
+  border: 1px solid #d3dff1;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.cell-input {
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cell-input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 1.5px #1d4ed8;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 78, 216, 0.26);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(29, 78, 216, 0.48);
+}

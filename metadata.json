@@ -1,0 +1,8 @@
+{
+  "name": "MizanPro Desktop ERP — UI Concept",
+  "description": "نموذج تصميم مبدئي لواجهة سطح المكتب للنظام المحاسبي الإداري المحلي",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
